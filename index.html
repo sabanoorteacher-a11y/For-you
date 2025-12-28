@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Luo Qilai</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: #0f0f14;
+    color: #e6e6eb;
+    line-height: 1.8;
+  }
+
+  section {
+    max-width: 760px;
+    margin: auto;
+    padding: 80px 24px;
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all 1s ease;
+  }
+
+  section.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  h1 {
+    font-size: 2.1em;
+    font-weight: normal;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    font-weight: normal;
+    margin-bottom: 22px;
+    color: #c9c9ff;
+  }
+
+  p {
+    font-size: 1.02em;
+    margin-bottom: 14px;
+  }
+
+  .cn {
+    font-size: 0.95em;
+    opacity: 0.8;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.05);
+    padding: 26px;
+    border-radius: 14px;
+    margin-bottom: 26px;
+  }
+
+  button {
+    background: transparent;
+    border: 1px solid #c9c9ff;
+    color: #c9c9ff;
+    padding: 10px 22px;
+    border-radius: 22px;
+    cursor: pointer;
+    margin: 6px;
+    font-size: 0.95em;
+  }
+
+  button:hover {
+    background: #c9c9ff;
+    color: #0f0f14;
+  }
+
+  .hidden {
+    display: none;
+    margin-top: 18px;
+    font-style: italic;
+    font-size: 0.95em;
+  }
+
+  footer {
+    text-align: center;
+    opacity: 0.6;
+    padding-bottom: 60px;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<section>
+  <h1>Luo Qilai</h1>
+  <p>This is not a normal website.</p>
+  <p class="cn">这不是一个普通的网站。</p>
+
+  <p>It doesn’t rush you. It doesn’t ask for anything.</p>
+  <p class="cn">它不会催促你，也不会向你索取什么。</p>
+
+  <p>It exists quietly — the way some connections do.</p>
+  <p class="cn">它安静地存在着，就像有些感情一样。</p>
+</section>
+
+<!-- SCROLL LETTERS -->
+<section>
+  <h2>Things I Never Say All At Once</h2>
+  <div class="card">
+    <p>I noticed how you listen — not loudly, but fully.</p>
+    <p class="cn">我注意到你倾听的方式——不张扬，却很认真。</p>
+  </div>
+  <div class="card">
+    <p>You made presence feel possible, even through distance.</p>
+    <p class="cn">即使隔着距离，你也让我感受到陪伴。</p>
+  </div>
+  <div class="card">
+    <p>Loving you didn’t feel dramatic. It felt steady.</p>
+    <p class="cn">爱你并不轰轰烈烈，却很踏实。</p>
+  </div>
+</section>
+
+<!-- IF YOU EVER FEEL -->
+<section>
+  <h2>If You Ever Feel…</h2>
+  <div class="card">
+    <p><strong>Unseen:</strong> I see more than you show.</p>
+    <p class="cn"><strong>被忽视时：</strong>我看到的，比你表现出来的更多。</p>
+
+    <p><strong>Too much:</strong> You are exactly enough.</p>
+    <p class="cn"><strong>觉得自己太多时：</strong>你刚刚好。</p>
+
+    <p><strong>Tired:</strong> You don’t need to earn care.</p>
+    <p class="cn"><strong>疲惫时：</strong>你不需要努力才能被在乎。</p>
+  </div>
+</section>
+
+<!-- WHAT I LEARNED -->
+<section>
+  <h2>What Loving You Taught Me</h2>
+  <div class="card">
+    <p>Consistency is a form of romance.</p>
+    <p class="cn">原来，稳定本身就是一种浪漫。</p>
+
+    <p>Calm can be deeply intense.</p>
+    <p class="cn">平静，也可以很深刻。</p>
+
+    <p>Choosing quietly is still choosing fully.</p>
+    <p class="cn">安静地选择，依然是坚定的选择。</p>
+  </div>
+</section>
+
+<!-- STORY -->
+<section>
+  <h2>Our Story</h2>
+  <div class="card">
+    <p><strong>Before you:</strong> I didn’t expect this.</p>
+    <p class="cn"><strong>遇见你之前：</strong>我没有预料到这一切。</p>
+
+    <p><strong>Meeting you:</strong> Something softened.</p>
+    <p class="cn"><strong>遇见你：</strong>有些地方变得柔软。</p>
+
+    <p><strong>Knowing you:</strong> Felt natural.</p>
+    <p class="cn"><strong>了解你：</strong>一切都很自然。</p>
+
+    <p><strong>Choosing you:</strong> Still feels right.</p>
+    <p class="cn"><strong>选择你：</strong>直到现在，依然觉得对。</p>
+  </div>
+</section>
+
+<!-- MOOD -->
+<section>
+  <h2>Choose Your Moment</h2>
+  <button onclick="showMood('calm')">When you are calm</button>
+  <button onclick="showMood('over')">When you overthink</button>
+  <button onclick="showMood('miss')">When you miss me</button>
+
+  <div id="calm" class="hidden">
+    Stay here. Nothing is required of you.<br>
+    <span class="cn">待在这里吧，你不需要做任何事。</span>
+  </div>
+
+  <div id="over" class="hidden">
+    You don’t have to solve everything tonight.<br>
+    <span class="cn">今晚，你不必解决所有问题。</span>
+  </div>
+
+  <div id="miss" class="hidden">
+    Distance doesn’t erase intention.<br>
+    <span class="cn">距离，无法抹去真心。</span>
+  </div>
+</section>
+
+<!-- END -->
+<section>
+  <p>This website will stay here.</p>
+  <p class="cn">这个网站会一直在这里。</p>
+
+  <p>Even on days I don’t explain myself well.</p>
+  <p class="cn">即使有些时候，我不太会表达自己。</p>
+</section>
+
+<footer>
+  — Saba
+</footer>
+
+<script>
+  const sections = document.querySelectorAll("section");
+  window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+      if (sec.getBoundingClientRect().top < window.innerHeight - 100) {
+        sec.classList.add("show");
+      }
+    });
+  });
+
+  function showMood(id) {
+    document.querySelectorAll(".hidden").forEach(el => el.style.display = "none");
+    document.getElementById(id).style.display = "block";
+  }
+</script>
+
+</body>
+</html>
